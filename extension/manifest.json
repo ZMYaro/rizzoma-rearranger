@@ -1,15 +1,10 @@
 {
-	"manifest_version": 2,
+	"manifest_version": 3,
 	"name": "Rizzoma Rearranger",
-	"version": "1.0",
+	"version": "2.0",
 	"description": "Rearranges and cleans up the Rizzoma interface for a better experience.",
 	"icons": {
 	},
-	
-	"permissions": [
-		"*://rizzoma.com/topic/*",
-		"*://pre.rizzoma.com/topic/*"
-	],
 	
 	"content_scripts": [{
 		"matches": [
